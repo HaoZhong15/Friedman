@@ -1,0 +1,10 @@
+Package: Friedman
+Title: Minimal Helpers for Coursework
+Version: 0.0.0.9000
+Authors@R: person("Hao", "Zhong", email="hzhong5@usf.edu", role=c("aut","cre"))
+Description: A minimal package used for coursework demos.
+Depends: R (>= 3.1.2)
+Imports: ggplot2, dplyr
+License: CC0
+LazyData: true
+RoxygenNote: 7.3.3
